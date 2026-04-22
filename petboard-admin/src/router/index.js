@@ -1,10 +1,11 @@
-import {createRouter, createWebHistory} from 'vue-router';
+﻿import {createRouter, createWebHistory} from 'vue-router';
 
 const routes = [
     {
         path: '/login',
         name: 'Login',
-        component: () => import('@/views/Login.vue')
+        component: () => import('@/views/Login.vue'),
+        meta: {title: '登录', public: true}
     },
     {
         path: '/',
@@ -39,12 +40,20 @@ const router = createRouter({
 });
 
 router.beforeEach((to, from, next) => {
+    document.title = to.meta?.title ? `PetBoard Admin - ${to.meta.title}` : 'PetBoard Admin';
     const token = localStorage.getItem('adminToken');
-    if (to.path !== '/login' && !token) {
+
+    if (!to.meta?.public && !token) {
         next('/login');
-    } else {
-        next();
+        return;
     }
+
+    if (to.path === '/login' && token) {
+        next('/dashboard');
+        return;
+    }
+
+    next();
 });
 
 export default router;

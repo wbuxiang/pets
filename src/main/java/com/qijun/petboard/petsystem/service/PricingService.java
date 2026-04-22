@@ -3,24 +3,25 @@ package com.qijun.petboard.petsystem.service;
 import com.qijun.petboard.petsystem.entity.PricingRule;
 
 import java.math.BigDecimal;
-import java.time.LocalDateTime;
+import java.time.LocalDate;
 import java.util.List;
 
 /**
- * 动态定价服务接口
+ * 动态定价服务接口 (重构版 - 防篡改 & 精准计费)
  */
 public interface PricingService {
 
     /**
-     * 计算订单最终价格
+     * 动态定价核心引擎：计算订单最终价格 (后端安全查库，防前端篡改)
      *
-     * @param basePrice     基础价格
-     * @param startTime     开始时间
-     * @param endTime       结束时间
-     * @param extraServices 增值服务费用
-     * @return 最终价格
+     * @param cageId          选择的笼舍ID
+     * @param startDate       寄养开始日期
+     * @param endDate         寄养结束日期
+     * @param extraServiceIds 增值服务ID列表 (如洗澡、每日遛玩)
+     * @param hasInsurance    是否购买宠物意外险
+     * @return 最终计算的订单总价
      */
-    BigDecimal calculateFinalPrice(BigDecimal basePrice, LocalDateTime startTime, LocalDateTime endTime, BigDecimal extraServices);
+    BigDecimal calculateOrderPrice(Long cageId, LocalDate startDate, LocalDate endDate, List<Long> extraServiceIds, boolean hasInsurance);
 
     /**
      * 获取当前生效的定价规则

@@ -1,10 +1,11 @@
-import request from '@/utils/request';
+﻿import request from '@/utils/request';
 
-// 登录
 export const login = (data) => request.post('/auth/login', data);
 
-// 注册
 export const register = (data) => request.post('/auth/register', data);
 
-// 获取用户信息
-export const getUserInfo = (id) => request.get(`/user/${id}`);
+export const getProfile = () => request.get('/user/profile');
+
+export const updateProfile = (data) => request.put('/user/profile', data);
+
+export const changePassword = (data) => request.put('/user/password', data);

@@ -334,3 +334,481 @@ This generated password is for development use only. Your security configuration
 2026-04-22T02:17:40.161+08:00  INFO 23864 --- [PetBoard-backend] [SpringApplicationShutdownHook] o.s.m.s.b.SimpleBrokerMessageHandler     : Stopped.
 2026-04-22T02:17:40.189+08:00  INFO 23864 --- [PetBoard-backend] [SpringApplicationShutdownHook] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} closing ...
 2026-04-22T02:17:40.193+08:00  INFO 23864 --- [PetBoard-backend] [SpringApplicationShutdownHook] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} closed
+2026-04-22T04:53:57.207+08:00  INFO 23264 --- [PetBoard-backend] [restartedMain] c.q.p.p.PetBoardBackendApplication       : Starting PetBoardBackendApplication using Java 17.0.12 with PID 23264 (E:\Design\PetBoard-backend\build\classes\java\main started by 30837 in E:\Design\PetBoard-backend)
+2026-04-22T04:53:57.211+08:00  INFO 23264 --- [PetBoard-backend] [restartedMain] c.q.p.p.PetBoardBackendApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-04-22T04:53:57.281+08:00  INFO 23264 --- [PetBoard-backend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-04-22T04:53:57.281+08:00  INFO 23264 --- [PetBoard-backend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-04-22T04:53:59.284+08:00  INFO 23264 --- [PetBoard-backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-22T04:53:59.287+08:00  INFO 23264 --- [PetBoard-backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-22T04:53:59.319+08:00  INFO 23264 --- [PetBoard-backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 13 ms. Found 0 Redis repository interfaces.
+2026-04-22T04:54:00.288+08:00  INFO 23264 --- [PetBoard-backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-04-22T04:54:00.303+08:00  INFO 23264 --- [PetBoard-backend] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-22T04:54:00.303+08:00  INFO 23264 --- [PetBoard-backend] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.53]
+2026-04-22T04:54:00.393+08:00  INFO 23264 --- [PetBoard-backend] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-04-22T04:54:00.394+08:00  INFO 23264 --- [PetBoard-backend] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3112 ms
+2026-04-22T04:54:00.575+08:00 DEBUG 23264 --- [PetBoard-backend] [restartedMain] c.q.p.petsystem.config.JwtAuthFilter     : Filter 'jwtAuthFilter' configured for use
+2026-04-22T04:54:01.082+08:00  INFO 23264 --- [PetBoard-backend] [restartedMain] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} inited
+2026-04-22T04:54:04.702+08:00  INFO 23264 --- [PetBoard-backend] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-04-22T04:54:04.769+08:00  WARN 23264 --- [PetBoard-backend] [restartedMain] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: d7d989e7-b7c7-48e0-93b4-088f43e27536
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-04-22T04:54:04.777+08:00  INFO 23264 --- [PetBoard-backend] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-04-22T04:54:05.685+08:00  INFO 23264 --- [PetBoard-backend] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-04-22T04:54:05.761+08:00  INFO 23264 --- [PetBoard-backend] [restartedMain] o.s.m.s.b.SimpleBrokerMessageHandler     : Starting...
+2026-04-22T04:54:05.761+08:00  INFO 23264 --- [PetBoard-backend] [restartedMain] o.s.m.s.b.SimpleBrokerMessageHandler     : BrokerAvailabilityEvent[available=true, SimpleBrokerMessageHandler [org.springframework.messaging.simp.broker.DefaultSubscriptionRegistry@75704855]]
+2026-04-22T04:54:05.762+08:00  INFO 23264 --- [PetBoard-backend] [restartedMain] o.s.m.s.b.SimpleBrokerMessageHandler     : Started.
+2026-04-22T04:54:05.783+08:00  INFO 23264 --- [PetBoard-backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-04-22T04:54:05.804+08:00  INFO 23264 --- [PetBoard-backend] [restartedMain] c.q.p.p.PetBoardBackendApplication       : Started PetBoardBackendApplication in 9.149 seconds (process running for 10.761)
+2026-04-22T04:54:05.820+08:00  INFO 23264 --- [PetBoard-backend] [MessageBroker-1] c.q.p.petsystem.task.OrderTimeoutTask    : 开始执行订单超时检测任务...
+2026-04-22T04:54:05.955+08:00  INFO 23264 --- [PetBoard-backend] [MessageBroker-1] c.q.p.petsystem.task.OrderTimeoutTask    : 无超时订单，任务完成
+2026-04-22T04:54:06.413+08:00  INFO 23264 --- [PetBoard-backend] [RMI TCP Connection(3)-192.168.4.60] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-22T04:54:06.413+08:00  INFO 23264 --- [PetBoard-backend] [RMI TCP Connection(3)-192.168.4.60] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-04-22T04:54:06.418+08:00  INFO 23264 --- [PetBoard-backend] [RMI TCP Connection(3)-192.168.4.60] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-04-22T04:55:05.732+08:00  INFO 23264 --- [PetBoard-backend] [MessageBroker-2] o.s.w.s.c.WebSocketMessageBrokerStats    : WebSocketSession[0 current WS(0)-HttpStream(0)-HttpPoll(0), 0 total, 0 closed abnormally (0 connect failure, 0 send limit, 0 transport error)], stompSubProtocol[processed CONNECT(0)-CONNECTED(0)-DISCONNECT(0)], stompBrokerRelay[null], inboundChannel[pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 0], outboundChannel[pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 0], sockJsScheduler[pool size = 3, active threads = 1, queued tasks = 1, completed tasks = 1]
+2026-04-22T05:04:05.867+08:00  INFO 23264 --- [PetBoard-backend] [MessageBroker-1] c.q.p.petsystem.task.OrderTimeoutTask    : 开始执行订单超时检测任务...
+2026-04-22T05:04:05.871+08:00  INFO 23264 --- [PetBoard-backend] [MessageBroker-1] c.q.p.petsystem.task.OrderTimeoutTask    : 无超时订单，任务完成
+2026-04-22T05:13:48.547+08:00  INFO 23264 --- [PetBoard-backend] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-22T05:13:49.043+08:00  INFO 23264 --- [PetBoard-backend] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-04-22T05:13:49.052+08:00  INFO 23264 --- [PetBoard-backend] [SpringApplicationShutdownHook] o.s.m.s.b.SimpleBrokerMessageHandler     : Stopping...
+2026-04-22T05:13:49.052+08:00  INFO 23264 --- [PetBoard-backend] [SpringApplicationShutdownHook] o.s.m.s.b.SimpleBrokerMessageHandler     : BrokerAvailabilityEvent[available=false, SimpleBrokerMessageHandler [org.springframework.messaging.simp.broker.DefaultSubscriptionRegistry@75704855]]
+2026-04-22T05:13:49.052+08:00  INFO 23264 --- [PetBoard-backend] [SpringApplicationShutdownHook] o.s.m.s.b.SimpleBrokerMessageHandler     : Stopped.
+2026-04-22T05:13:49.140+08:00  INFO 23264 --- [PetBoard-backend] [SpringApplicationShutdownHook] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} closing ...
+2026-04-22T05:13:49.164+08:00  INFO 23264 --- [PetBoard-backend] [SpringApplicationShutdownHook] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} closed
+2026-04-22T15:40:32.684+08:00  INFO 34096 --- [PetBoard-backend] [main] c.q.p.p.PetBoardBackendApplicationTests  : Starting PetBoardBackendApplicationTests using Java 17.0.12 with PID 34096 (started by 30837 in E:\Design\PetBoard-backend)
+2026-04-22T15:40:32.686+08:00  INFO 34096 --- [PetBoard-backend] [main] c.q.p.p.PetBoardBackendApplicationTests  : No active profile set, falling back to 1 default profile: "default"
+2026-04-22T15:40:35.037+08:00  INFO 34096 --- [PetBoard-backend] [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-22T15:40:35.041+08:00  INFO 34096 --- [PetBoard-backend] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-22T15:40:35.100+08:00  INFO 34096 --- [PetBoard-backend] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 23 ms. Found 0 Redis repository interfaces.
+2026-04-22T15:40:36.930+08:00  INFO 34096 --- [PetBoard-backend] [main] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} inited
+2026-04-22T15:40:41.214+08:00  INFO 34096 --- [PetBoard-backend] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-04-22T15:40:41.294+08:00  WARN 34096 --- [PetBoard-backend] [main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 2ef48349-886e-49ac-a4a7-70b5c1fa4c2a
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-04-22T15:40:41.313+08:00  INFO 34096 --- [PetBoard-backend] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-04-22T15:40:41.982+08:00  WARN 34096 --- [PetBoard-backend] [main] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2026-04-22T15:40:42.793+08:00  INFO 34096 --- [PetBoard-backend] [main] o.s.m.s.b.SimpleBrokerMessageHandler     : Starting...
+2026-04-22T15:40:42.795+08:00  INFO 34096 --- [PetBoard-backend] [main] o.s.m.s.b.SimpleBrokerMessageHandler     : BrokerAvailabilityEvent[available=true, SimpleBrokerMessageHandler [org.springframework.messaging.simp.broker.DefaultSubscriptionRegistry@4b02dc4e]]
+2026-04-22T15:40:42.796+08:00  INFO 34096 --- [PetBoard-backend] [main] o.s.m.s.b.SimpleBrokerMessageHandler     : Started.
+2026-04-22T15:40:42.838+08:00  INFO 34096 --- [PetBoard-backend] [main] c.q.p.p.PetBoardBackendApplicationTests  : Started PetBoardBackendApplicationTests in 10.858 seconds (process running for 12.092)
+2026-04-22T15:40:42.862+08:00  INFO 34096 --- [PetBoard-backend] [MessageBroker-1] c.q.p.petsystem.task.OrderTimeoutTask    : ��ʼִ�ж�����ʱ�������...
+2026-04-22T15:40:43.060+08:00  INFO 34096 --- [PetBoard-backend] [MessageBroker-1] c.q.p.petsystem.task.OrderTimeoutTask    : �޳�ʱ�������������
+2026-04-22T15:40:43.608+08:00  INFO 34096 --- [PetBoard-backend] [SpringApplicationShutdownHook] o.s.m.s.b.SimpleBrokerMessageHandler     : Stopping...
+2026-04-22T15:40:43.609+08:00  INFO 34096 --- [PetBoard-backend] [SpringApplicationShutdownHook] o.s.m.s.b.SimpleBrokerMessageHandler     : BrokerAvailabilityEvent[available=false, SimpleBrokerMessageHandler [org.springframework.messaging.simp.broker.DefaultSubscriptionRegistry@4b02dc4e]]
+2026-04-22T15:40:43.609+08:00  INFO 34096 --- [PetBoard-backend] [SpringApplicationShutdownHook] o.s.m.s.b.SimpleBrokerMessageHandler     : Stopped.
+2026-04-22T15:40:43.670+08:00  INFO 34096 --- [PetBoard-backend] [SpringApplicationShutdownHook] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} closing ...
+2026-04-22T15:40:43.678+08:00  INFO 34096 --- [PetBoard-backend] [SpringApplicationShutdownHook] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} closed
+2026-04-22T15:41:13.642+08:00  INFO 18928 --- [PetBoard-backend] [restartedMain] c.q.p.p.PetBoardBackendApplication       : Starting PetBoardBackendApplication using Java 17.0.12 with PID 18928 (E:\Design\PetBoard-backend\target\classes started by 30837 in E:\Design\PetBoard-backend)
+2026-04-22T15:41:13.644+08:00  INFO 18928 --- [PetBoard-backend] [restartedMain] c.q.p.p.PetBoardBackendApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-04-22T15:41:13.695+08:00  INFO 18928 --- [PetBoard-backend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-04-22T15:41:13.695+08:00  INFO 18928 --- [PetBoard-backend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-04-22T15:41:15.103+08:00  INFO 18928 --- [PetBoard-backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-22T15:41:15.108+08:00  INFO 18928 --- [PetBoard-backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-22T15:41:15.144+08:00  INFO 18928 --- [PetBoard-backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 15 ms. Found 0 Redis repository interfaces.
+2026-04-22T15:41:15.957+08:00  INFO 18928 --- [PetBoard-backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-04-22T15:41:15.972+08:00  INFO 18928 --- [PetBoard-backend] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-22T15:41:15.973+08:00  INFO 18928 --- [PetBoard-backend] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.53]
+2026-04-22T15:41:16.059+08:00  INFO 18928 --- [PetBoard-backend] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-04-22T15:41:16.060+08:00  INFO 18928 --- [PetBoard-backend] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2364 ms
+2026-04-22T15:41:16.206+08:00 DEBUG 18928 --- [PetBoard-backend] [restartedMain] c.q.p.petsystem.config.JwtAuthFilter     : Filter 'jwtAuthFilter' configured for use
+2026-04-22T15:41:16.719+08:00  INFO 18928 --- [PetBoard-backend] [restartedMain] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} inited
+2026-04-22T15:41:19.566+08:00  INFO 18928 --- [PetBoard-backend] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-04-22T15:41:19.616+08:00  WARN 18928 --- [PetBoard-backend] [restartedMain] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 52e11b62-1df6-4eed-8458-520585807450
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-04-22T15:41:19.631+08:00  INFO 18928 --- [PetBoard-backend] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-04-22T15:41:19.951+08:00  WARN 18928 --- [PetBoard-backend] [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2026-04-22T15:41:20.385+08:00  INFO 18928 --- [PetBoard-backend] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-04-22T15:41:20.432+08:00  INFO 18928 --- [PetBoard-backend] [restartedMain] o.s.m.s.b.SimpleBrokerMessageHandler     : Starting...
+2026-04-22T15:41:20.432+08:00  INFO 18928 --- [PetBoard-backend] [restartedMain] o.s.m.s.b.SimpleBrokerMessageHandler     : BrokerAvailabilityEvent[available=true, SimpleBrokerMessageHandler [org.springframework.messaging.simp.broker.DefaultSubscriptionRegistry@5aa51b99]]
+2026-04-22T15:41:20.433+08:00  INFO 18928 --- [PetBoard-backend] [restartedMain] o.s.m.s.b.SimpleBrokerMessageHandler     : Started.
+2026-04-22T15:41:20.459+08:00  INFO 18928 --- [PetBoard-backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-04-22T15:41:20.485+08:00  INFO 18928 --- [PetBoard-backend] [restartedMain] c.q.p.p.PetBoardBackendApplication       : Started PetBoardBackendApplication in 7.727 seconds (process running for 8.373)
+2026-04-22T15:41:20.504+08:00  INFO 18928 --- [PetBoard-backend] [MessageBroker-1] c.q.p.petsystem.task.OrderTimeoutTask    : ��ʼִ�ж�����ʱ�������...
+2026-04-22T15:41:20.640+08:00  INFO 18928 --- [PetBoard-backend] [MessageBroker-1] c.q.p.petsystem.task.OrderTimeoutTask    : �޳�ʱ�������������
+2026-04-22T15:42:20.423+08:00  INFO 18928 --- [PetBoard-backend] [MessageBroker-2] o.s.w.s.c.WebSocketMessageBrokerStats    : WebSocketSession[0 current WS(0)-HttpStream(0)-HttpPoll(0), 0 total, 0 closed abnormally (0 connect failure, 0 send limit, 0 transport error)], stompSubProtocol[processed CONNECT(0)-CONNECTED(0)-DISCONNECT(0)], stompBrokerRelay[null], inboundChannel[pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 0], outboundChannel[pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 0], sockJsScheduler[pool size = 3, active threads = 1, queued tasks = 1, completed tasks = 1]
+2026-04-22T15:44:22.017+08:00  INFO 18928 --- [PetBoard-backend] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-22T15:44:22.017+08:00  INFO 18928 --- [PetBoard-backend] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-04-22T15:44:22.019+08:00  INFO 18928 --- [PetBoard-backend] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-04-22T15:51:20.523+08:00  INFO 18928 --- [PetBoard-backend] [MessageBroker-1] c.q.p.petsystem.task.OrderTimeoutTask    : ��ʼִ�ж�����ʱ�������...
+2026-04-22T15:51:20.533+08:00  INFO 18928 --- [PetBoard-backend] [MessageBroker-1] c.q.p.petsystem.task.OrderTimeoutTask    : �޳�ʱ�������������
+2026-04-22T15:58:07.970+08:00  INFO 36380 --- [PetBoard-backend] [restartedMain] c.q.p.p.PetBoardBackendApplication       : Starting PetBoardBackendApplication using Java 17.0.12 with PID 36380 (E:\Design\PetBoard-backend\target\classes started by 30837 in E:\Design\PetBoard-backend)
+2026-04-22T15:58:07.974+08:00  INFO 36380 --- [PetBoard-backend] [restartedMain] c.q.p.p.PetBoardBackendApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-04-22T15:58:08.045+08:00  INFO 36380 --- [PetBoard-backend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-04-22T15:58:08.047+08:00  INFO 36380 --- [PetBoard-backend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-04-22T15:58:09.604+08:00  INFO 36380 --- [PetBoard-backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-22T15:58:09.609+08:00  INFO 36380 --- [PetBoard-backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-22T15:58:09.646+08:00  INFO 36380 --- [PetBoard-backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 14 ms. Found 0 Redis repository interfaces.
+2026-04-22T15:58:10.451+08:00  INFO 36380 --- [PetBoard-backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-04-22T15:58:10.472+08:00  INFO 36380 --- [PetBoard-backend] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-22T15:58:10.472+08:00  INFO 36380 --- [PetBoard-backend] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.53]
+2026-04-22T15:58:10.566+08:00  INFO 36380 --- [PetBoard-backend] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-04-22T15:58:10.567+08:00  INFO 36380 --- [PetBoard-backend] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2519 ms
+2026-04-22T15:58:10.746+08:00 DEBUG 36380 --- [PetBoard-backend] [restartedMain] c.q.p.petsystem.config.JwtAuthFilter     : Filter 'jwtAuthFilter' configured for use
+2026-04-22T15:58:11.358+08:00  INFO 36380 --- [PetBoard-backend] [restartedMain] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} inited
+2026-04-22T15:58:14.422+08:00  INFO 36380 --- [PetBoard-backend] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-04-22T15:58:14.467+08:00  WARN 36380 --- [PetBoard-backend] [restartedMain] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 5620ff4d-7141-412e-985f-9384b7307ab8
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-04-22T15:58:14.480+08:00  INFO 36380 --- [PetBoard-backend] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-04-22T15:58:14.857+08:00  WARN 36380 --- [PetBoard-backend] [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2026-04-22T15:58:15.370+08:00  WARN 36380 --- [PetBoard-backend] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2026-04-22T15:58:15.428+08:00  INFO 36380 --- [PetBoard-backend] [restartedMain] o.s.m.s.b.SimpleBrokerMessageHandler     : Starting...
+2026-04-22T15:58:15.429+08:00  INFO 36380 --- [PetBoard-backend] [restartedMain] o.s.m.s.b.SimpleBrokerMessageHandler     : BrokerAvailabilityEvent[available=true, SimpleBrokerMessageHandler [org.springframework.messaging.simp.broker.DefaultSubscriptionRegistry@37d07d5f]]
+2026-04-22T15:58:15.431+08:00  INFO 36380 --- [PetBoard-backend] [restartedMain] o.s.m.s.b.SimpleBrokerMessageHandler     : Started.
+2026-04-22T15:58:15.447+08:00  INFO 36380 --- [PetBoard-backend] [restartedMain] o.s.m.s.b.SimpleBrokerMessageHandler     : Stopping...
+2026-04-22T15:58:15.448+08:00  INFO 36380 --- [PetBoard-backend] [restartedMain] o.s.m.s.b.SimpleBrokerMessageHandler     : BrokerAvailabilityEvent[available=false, SimpleBrokerMessageHandler [org.springframework.messaging.simp.broker.DefaultSubscriptionRegistry@37d07d5f]]
+2026-04-22T15:58:15.448+08:00  INFO 36380 --- [PetBoard-backend] [restartedMain] o.s.m.s.b.SimpleBrokerMessageHandler     : Stopped.
+2026-04-22T15:58:15.478+08:00  WARN 36380 --- [PetBoard-backend] [restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2026-04-22T15:58:15.492+08:00  INFO 36380 --- [PetBoard-backend] [restartedMain] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} closing ...
+2026-04-22T15:58:15.505+08:00  INFO 36380 --- [PetBoard-backend] [restartedMain] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} closed
+2026-04-22T15:58:15.550+08:00  INFO 36380 --- [PetBoard-backend] [restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-04-22T15:58:15.573+08:00 ERROR 36380 --- [PetBoard-backend] [restartedMain] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+2026-04-22T16:00:58.632+08:00  INFO 26444 --- [PetBoard-backend] [restartedMain] c.q.p.p.PetBoardBackendApplication       : Starting PetBoardBackendApplication using Java 17.0.12 with PID 26444 (E:\Design\PetBoard-backend\target\classes started by 30837 in E:\Design\PetBoard-backend)
+2026-04-22T16:00:58.636+08:00  INFO 26444 --- [PetBoard-backend] [restartedMain] c.q.p.p.PetBoardBackendApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-04-22T16:00:58.693+08:00  INFO 26444 --- [PetBoard-backend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-04-22T16:00:58.694+08:00  INFO 26444 --- [PetBoard-backend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-04-22T16:01:00.812+08:00  INFO 26444 --- [PetBoard-backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-22T16:01:00.816+08:00  INFO 26444 --- [PetBoard-backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-22T16:01:00.854+08:00  INFO 26444 --- [PetBoard-backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 15 ms. Found 0 Redis repository interfaces.
+2026-04-22T16:01:01.815+08:00  INFO 26444 --- [PetBoard-backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-04-22T16:01:01.834+08:00  INFO 26444 --- [PetBoard-backend] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-22T16:01:01.834+08:00  INFO 26444 --- [PetBoard-backend] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.53]
+2026-04-22T16:01:01.918+08:00  INFO 26444 --- [PetBoard-backend] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-04-22T16:01:01.919+08:00  INFO 26444 --- [PetBoard-backend] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3223 ms
+2026-04-22T16:01:02.102+08:00 DEBUG 26444 --- [PetBoard-backend] [restartedMain] c.q.p.petsystem.config.JwtAuthFilter     : Filter 'jwtAuthFilter' configured for use
+2026-04-22T16:01:02.776+08:00  INFO 26444 --- [PetBoard-backend] [restartedMain] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} inited
+2026-04-22T16:01:06.559+08:00  INFO 26444 --- [PetBoard-backend] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-04-22T16:01:06.641+08:00  WARN 26444 --- [PetBoard-backend] [restartedMain] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: b3ff328f-866a-4416-b0ff-14eb1b80095e
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-04-22T16:01:06.658+08:00  INFO 26444 --- [PetBoard-backend] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-04-22T16:01:07.119+08:00  WARN 26444 --- [PetBoard-backend] [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2026-04-22T16:01:08.062+08:00  INFO 26444 --- [PetBoard-backend] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-04-22T16:01:08.149+08:00  INFO 26444 --- [PetBoard-backend] [restartedMain] o.s.m.s.b.SimpleBrokerMessageHandler     : Starting...
+2026-04-22T16:01:08.150+08:00  INFO 26444 --- [PetBoard-backend] [restartedMain] o.s.m.s.b.SimpleBrokerMessageHandler     : BrokerAvailabilityEvent[available=true, SimpleBrokerMessageHandler [org.springframework.messaging.simp.broker.DefaultSubscriptionRegistry@1f2c4fd6]]
+2026-04-22T16:01:08.152+08:00  INFO 26444 --- [PetBoard-backend] [restartedMain] o.s.m.s.b.SimpleBrokerMessageHandler     : Started.
+2026-04-22T16:01:08.187+08:00  INFO 26444 --- [PetBoard-backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-04-22T16:01:08.212+08:00  INFO 26444 --- [PetBoard-backend] [restartedMain] c.q.p.p.PetBoardBackendApplication       : Started PetBoardBackendApplication in 10.781 seconds (process running for 11.587)
+2026-04-22T16:01:08.239+08:00  INFO 26444 --- [PetBoard-backend] [MessageBroker-1] c.q.p.petsystem.task.OrderTimeoutTask    : ��ʼִ�ж�����ʱ�������...
+2026-04-22T16:01:08.444+08:00  INFO 26444 --- [PetBoard-backend] [MessageBroker-1] c.q.p.petsystem.task.OrderTimeoutTask    : �޳�ʱ�������������
+2026-04-22T16:01:09.600+08:00  INFO 26620 --- [PetBoard-backend] [restartedMain] c.q.p.p.PetBoardBackendApplication       : Starting PetBoardBackendApplication using Java 17.0.12 with PID 26620 (E:\Design\PetBoard-backend\build\classes\java\main started by 30837 in E:\Design\PetBoard-backend)
+2026-04-22T16:01:09.603+08:00  INFO 26620 --- [PetBoard-backend] [restartedMain] c.q.p.p.PetBoardBackendApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-04-22T16:01:09.674+08:00  INFO 26620 --- [PetBoard-backend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-04-22T16:01:09.674+08:00  INFO 26620 --- [PetBoard-backend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-04-22T16:01:11.183+08:00  INFO 26620 --- [PetBoard-backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-22T16:01:11.189+08:00  INFO 26620 --- [PetBoard-backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-22T16:01:11.217+08:00  INFO 26620 --- [PetBoard-backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 11 ms. Found 0 Redis repository interfaces.
+2026-04-22T16:01:12.077+08:00  INFO 26620 --- [PetBoard-backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-04-22T16:01:12.092+08:00  INFO 26620 --- [PetBoard-backend] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-22T16:01:12.092+08:00  INFO 26620 --- [PetBoard-backend] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.53]
+2026-04-22T16:01:12.186+08:00  INFO 26620 --- [PetBoard-backend] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-04-22T16:01:12.186+08:00  INFO 26620 --- [PetBoard-backend] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2511 ms
+2026-04-22T16:01:12.358+08:00 DEBUG 26620 --- [PetBoard-backend] [restartedMain] c.q.p.petsystem.config.JwtAuthFilter     : Filter 'jwtAuthFilter' configured for use
+2026-04-22T16:01:12.992+08:00  INFO 26620 --- [PetBoard-backend] [restartedMain] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} inited
+2026-04-22T16:01:15.992+08:00  INFO 26620 --- [PetBoard-backend] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-04-22T16:01:16.045+08:00  WARN 26620 --- [PetBoard-backend] [restartedMain] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 44e2d4af-3930-4c64-971e-d80c2790e7a2
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-04-22T16:01:16.054+08:00  INFO 26620 --- [PetBoard-backend] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-04-22T16:01:16.980+08:00  WARN 26620 --- [PetBoard-backend] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2026-04-22T16:01:17.038+08:00  INFO 26620 --- [PetBoard-backend] [restartedMain] o.s.m.s.b.SimpleBrokerMessageHandler     : Starting...
+2026-04-22T16:01:17.039+08:00  INFO 26620 --- [PetBoard-backend] [restartedMain] o.s.m.s.b.SimpleBrokerMessageHandler     : BrokerAvailabilityEvent[available=true, SimpleBrokerMessageHandler [org.springframework.messaging.simp.broker.DefaultSubscriptionRegistry@15239b65]]
+2026-04-22T16:01:17.040+08:00  INFO 26620 --- [PetBoard-backend] [restartedMain] o.s.m.s.b.SimpleBrokerMessageHandler     : Started.
+2026-04-22T16:01:17.055+08:00  INFO 26620 --- [PetBoard-backend] [restartedMain] o.s.m.s.b.SimpleBrokerMessageHandler     : Stopping...
+2026-04-22T16:01:17.055+08:00  INFO 26620 --- [PetBoard-backend] [restartedMain] o.s.m.s.b.SimpleBrokerMessageHandler     : BrokerAvailabilityEvent[available=false, SimpleBrokerMessageHandler [org.springframework.messaging.simp.broker.DefaultSubscriptionRegistry@15239b65]]
+2026-04-22T16:01:17.055+08:00  INFO 26620 --- [PetBoard-backend] [restartedMain] o.s.m.s.b.SimpleBrokerMessageHandler     : Stopped.
+2026-04-22T16:01:17.078+08:00  WARN 26620 --- [PetBoard-backend] [restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2026-04-22T16:01:17.093+08:00  INFO 26620 --- [PetBoard-backend] [restartedMain] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} closing ...
+2026-04-22T16:01:17.106+08:00  INFO 26620 --- [PetBoard-backend] [restartedMain] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} closed
+2026-04-22T16:01:17.135+08:00  INFO 26620 --- [PetBoard-backend] [restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-04-22T16:01:17.152+08:00 ERROR 26620 --- [PetBoard-backend] [restartedMain] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+2026-04-22T16:02:08.122+08:00  INFO 26444 --- [PetBoard-backend] [MessageBroker-2] o.s.w.s.c.WebSocketMessageBrokerStats    : WebSocketSession[0 current WS(0)-HttpStream(0)-HttpPoll(0), 0 total, 0 closed abnormally (0 connect failure, 0 send limit, 0 transport error)], stompSubProtocol[processed CONNECT(0)-CONNECTED(0)-DISCONNECT(0)], stompBrokerRelay[null], inboundChannel[pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 0], outboundChannel[pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 0], sockJsScheduler[pool size = 3, active threads = 1, queued tasks = 1, completed tasks = 1]
+2026-04-22T16:03:31.083+08:00  INFO 12960 --- [PetBoard-backend] [restartedMain] c.q.p.p.PetBoardBackendApplication       : Starting PetBoardBackendApplication using Java 17.0.12 with PID 12960 (E:\Design\PetBoard-backend\target\classes started by 30837 in E:\Design\PetBoard-backend)
+2026-04-22T16:03:31.086+08:00  INFO 12960 --- [PetBoard-backend] [restartedMain] c.q.p.p.PetBoardBackendApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-04-22T16:03:31.139+08:00  INFO 12960 --- [PetBoard-backend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-04-22T16:03:31.140+08:00  INFO 12960 --- [PetBoard-backend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-04-22T16:03:32.699+08:00  INFO 12960 --- [PetBoard-backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-22T16:03:32.702+08:00  INFO 12960 --- [PetBoard-backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-22T16:03:32.739+08:00  INFO 12960 --- [PetBoard-backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 16 ms. Found 0 Redis repository interfaces.
+2026-04-22T16:03:33.446+08:00  INFO 12960 --- [PetBoard-backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-04-22T16:03:33.462+08:00  INFO 12960 --- [PetBoard-backend] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-22T16:03:33.462+08:00  INFO 12960 --- [PetBoard-backend] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.53]
+2026-04-22T16:03:33.540+08:00  INFO 12960 --- [PetBoard-backend] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-04-22T16:03:33.540+08:00  INFO 12960 --- [PetBoard-backend] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2400 ms
+2026-04-22T16:03:33.720+08:00 DEBUG 12960 --- [PetBoard-backend] [restartedMain] c.q.p.petsystem.config.JwtAuthFilter     : Filter 'jwtAuthFilter' configured for use
+2026-04-22T16:03:34.233+08:00  INFO 12960 --- [PetBoard-backend] [restartedMain] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} inited
+2026-04-22T16:03:37.078+08:00  INFO 12960 --- [PetBoard-backend] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-04-22T16:03:37.122+08:00  WARN 12960 --- [PetBoard-backend] [restartedMain] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: cff6fc0e-0d77-437d-916f-aa62ae755dd1
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-04-22T16:03:37.135+08:00  INFO 12960 --- [PetBoard-backend] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-04-22T16:03:37.449+08:00  WARN 12960 --- [PetBoard-backend] [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2026-04-22T16:03:37.933+08:00  INFO 12960 --- [PetBoard-backend] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-04-22T16:03:37.981+08:00  INFO 12960 --- [PetBoard-backend] [restartedMain] o.s.m.s.b.SimpleBrokerMessageHandler     : Starting...
+2026-04-22T16:03:37.982+08:00  INFO 12960 --- [PetBoard-backend] [restartedMain] o.s.m.s.b.SimpleBrokerMessageHandler     : BrokerAvailabilityEvent[available=true, SimpleBrokerMessageHandler [org.springframework.messaging.simp.broker.DefaultSubscriptionRegistry@2938284e]]
+2026-04-22T16:03:37.982+08:00  INFO 12960 --- [PetBoard-backend] [restartedMain] o.s.m.s.b.SimpleBrokerMessageHandler     : Started.
+2026-04-22T16:03:38.012+08:00  INFO 12960 --- [PetBoard-backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-04-22T16:03:38.031+08:00  INFO 12960 --- [PetBoard-backend] [restartedMain] c.q.p.p.PetBoardBackendApplication       : Started PetBoardBackendApplication in 7.844 seconds (process running for 8.347)
+2026-04-22T16:03:38.053+08:00  INFO 12960 --- [PetBoard-backend] [MessageBroker-1] c.q.p.petsystem.task.OrderTimeoutTask    : ��ʼִ�ж�����ʱ�������...
+2026-04-22T16:03:38.178+08:00  INFO 12960 --- [PetBoard-backend] [MessageBroker-1] c.q.p.petsystem.task.OrderTimeoutTask    : �޳�ʱ�������������
+2026-04-22T16:04:37.963+08:00  INFO 12960 --- [PetBoard-backend] [MessageBroker-2] o.s.w.s.c.WebSocketMessageBrokerStats    : WebSocketSession[0 current WS(0)-HttpStream(0)-HttpPoll(0), 0 total, 0 closed abnormally (0 connect failure, 0 send limit, 0 transport error)], stompSubProtocol[processed CONNECT(0)-CONNECTED(0)-DISCONNECT(0)], stompBrokerRelay[null], inboundChannel[pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 0], outboundChannel[pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 0], sockJsScheduler[pool size = 3, active threads = 1, queued tasks = 1, completed tasks = 1]
+2026-04-22T16:05:22.895+08:00  INFO 12960 --- [PetBoard-backend] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-22T16:05:22.895+08:00  INFO 12960 --- [PetBoard-backend] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-04-22T16:05:22.897+08:00  INFO 12960 --- [PetBoard-backend] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-04-22T16:29:09.883+08:00  INFO 39840 --- [PetBoard-backend] [restartedMain] c.q.p.p.PetBoardBackendApplication       : Starting PetBoardBackendApplication using Java 17.0.12 with PID 39840 (E:\Design\PetBoard-backend\target\classes started by 30837 in E:\Design\PetBoard-backend)
+2026-04-22T16:29:09.886+08:00  INFO 39840 --- [PetBoard-backend] [restartedMain] c.q.p.p.PetBoardBackendApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-04-22T16:29:09.950+08:00  INFO 39840 --- [PetBoard-backend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-04-22T16:29:09.950+08:00  INFO 39840 --- [PetBoard-backend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-04-22T16:29:11.526+08:00  INFO 39840 --- [PetBoard-backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-22T16:29:11.530+08:00  INFO 39840 --- [PetBoard-backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-22T16:29:11.572+08:00  INFO 39840 --- [PetBoard-backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 12 ms. Found 0 Redis repository interfaces.
+2026-04-22T16:29:12.411+08:00  INFO 39840 --- [PetBoard-backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-04-22T16:29:12.428+08:00  INFO 39840 --- [PetBoard-backend] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-22T16:29:12.428+08:00  INFO 39840 --- [PetBoard-backend] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.53]
+2026-04-22T16:29:12.526+08:00  INFO 39840 --- [PetBoard-backend] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-04-22T16:29:12.527+08:00  INFO 39840 --- [PetBoard-backend] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2577 ms
+2026-04-22T16:29:12.692+08:00 DEBUG 39840 --- [PetBoard-backend] [restartedMain] c.q.p.petsystem.config.JwtAuthFilter     : Filter 'jwtAuthFilter' configured for use
+2026-04-22T16:29:13.308+08:00  INFO 39840 --- [PetBoard-backend] [restartedMain] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} inited
+2026-04-22T16:29:16.560+08:00  INFO 39840 --- [PetBoard-backend] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-04-22T16:29:16.622+08:00  WARN 39840 --- [PetBoard-backend] [restartedMain] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: b1bdde20-91b8-47c2-9998-4171b48b6f9d
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-04-22T16:29:16.644+08:00  INFO 39840 --- [PetBoard-backend] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-04-22T16:29:17.134+08:00  WARN 39840 --- [PetBoard-backend] [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2026-04-22T16:29:17.778+08:00  INFO 39840 --- [PetBoard-backend] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-04-22T16:29:17.844+08:00  INFO 39840 --- [PetBoard-backend] [restartedMain] o.s.m.s.b.SimpleBrokerMessageHandler     : Starting...
+2026-04-22T16:29:17.845+08:00  INFO 39840 --- [PetBoard-backend] [restartedMain] o.s.m.s.b.SimpleBrokerMessageHandler     : BrokerAvailabilityEvent[available=true, SimpleBrokerMessageHandler [org.springframework.messaging.simp.broker.DefaultSubscriptionRegistry@37d07d5f]]
+2026-04-22T16:29:17.847+08:00  INFO 39840 --- [PetBoard-backend] [restartedMain] o.s.m.s.b.SimpleBrokerMessageHandler     : Started.
+2026-04-22T16:29:17.870+08:00  INFO 39840 --- [PetBoard-backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-04-22T16:29:17.890+08:00  INFO 39840 --- [PetBoard-backend] [restartedMain] c.q.p.p.PetBoardBackendApplication       : Started PetBoardBackendApplication in 9.21 seconds (process running for 9.941)
+2026-04-22T16:29:17.910+08:00  INFO 39840 --- [PetBoard-backend] [MessageBroker-1] c.q.p.petsystem.task.OrderTimeoutTask    : ��ʼִ�ж�����ʱ�������...
+2026-04-22T16:29:18.059+08:00  INFO 39840 --- [PetBoard-backend] [MessageBroker-1] c.q.p.petsystem.task.OrderTimeoutTask    : �޳�ʱ�������������
+2026-04-22T16:30:17.826+08:00  INFO 39840 --- [PetBoard-backend] [MessageBroker-2] o.s.w.s.c.WebSocketMessageBrokerStats    : WebSocketSession[0 current WS(0)-HttpStream(0)-HttpPoll(0), 0 total, 0 closed abnormally (0 connect failure, 0 send limit, 0 transport error)], stompSubProtocol[processed CONNECT(0)-CONNECTED(0)-DISCONNECT(0)], stompBrokerRelay[null], inboundChannel[pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 0], outboundChannel[pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 0], sockJsScheduler[pool size = 3, active threads = 1, queued tasks = 1, completed tasks = 1]
+2026-04-22T16:30:36.469+08:00  INFO 39840 --- [PetBoard-backend] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-22T16:30:36.470+08:00  INFO 39840 --- [PetBoard-backend] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-04-22T16:30:36.473+08:00  INFO 39840 --- [PetBoard-backend] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-04-22T16:31:19.390+08:00  INFO 22464 --- [PetBoard-backend] [restartedMain] c.q.p.p.PetBoardBackendApplication       : Starting PetBoardBackendApplication using Java 17.0.12 with PID 22464 (E:\Design\PetBoard-backend\build\classes\java\main started by 30837 in E:\Design\PetBoard-backend)
+2026-04-22T16:31:19.393+08:00  INFO 22464 --- [PetBoard-backend] [restartedMain] c.q.p.p.PetBoardBackendApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-04-22T16:31:19.454+08:00  INFO 22464 --- [PetBoard-backend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-04-22T16:31:19.455+08:00  INFO 22464 --- [PetBoard-backend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-04-22T16:31:21.197+08:00  INFO 22464 --- [PetBoard-backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-22T16:31:21.200+08:00  INFO 22464 --- [PetBoard-backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-22T16:31:21.233+08:00  INFO 22464 --- [PetBoard-backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 12 ms. Found 0 Redis repository interfaces.
+2026-04-22T16:31:22.123+08:00  INFO 22464 --- [PetBoard-backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-04-22T16:31:22.138+08:00  INFO 22464 --- [PetBoard-backend] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-22T16:31:22.138+08:00  INFO 22464 --- [PetBoard-backend] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.53]
+2026-04-22T16:31:22.236+08:00  INFO 22464 --- [PetBoard-backend] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-04-22T16:31:22.238+08:00  INFO 22464 --- [PetBoard-backend] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2783 ms
+2026-04-22T16:31:22.425+08:00 DEBUG 22464 --- [PetBoard-backend] [restartedMain] c.q.p.petsystem.config.JwtAuthFilter     : Filter 'jwtAuthFilter' configured for use
+2026-04-22T16:31:23.011+08:00  INFO 22464 --- [PetBoard-backend] [restartedMain] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} inited
+2026-04-22T16:31:26.583+08:00  INFO 22464 --- [PetBoard-backend] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-04-22T16:31:26.636+08:00  WARN 22464 --- [PetBoard-backend] [restartedMain] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 15cdd0da-3620-4225-bac2-dbf6e5efd86c
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-04-22T16:31:26.645+08:00  INFO 22464 --- [PetBoard-backend] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-04-22T16:31:27.701+08:00  WARN 22464 --- [PetBoard-backend] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2026-04-22T16:31:27.768+08:00  INFO 22464 --- [PetBoard-backend] [restartedMain] o.s.m.s.b.SimpleBrokerMessageHandler     : Starting...
+2026-04-22T16:31:27.768+08:00  INFO 22464 --- [PetBoard-backend] [restartedMain] o.s.m.s.b.SimpleBrokerMessageHandler     : BrokerAvailabilityEvent[available=true, SimpleBrokerMessageHandler [org.springframework.messaging.simp.broker.DefaultSubscriptionRegistry@7cd0f94b]]
+2026-04-22T16:31:27.770+08:00  INFO 22464 --- [PetBoard-backend] [restartedMain] o.s.m.s.b.SimpleBrokerMessageHandler     : Started.
+2026-04-22T16:31:27.788+08:00  INFO 22464 --- [PetBoard-backend] [restartedMain] o.s.m.s.b.SimpleBrokerMessageHandler     : Stopping...
+2026-04-22T16:31:27.789+08:00  INFO 22464 --- [PetBoard-backend] [restartedMain] o.s.m.s.b.SimpleBrokerMessageHandler     : BrokerAvailabilityEvent[available=false, SimpleBrokerMessageHandler [org.springframework.messaging.simp.broker.DefaultSubscriptionRegistry@7cd0f94b]]
+2026-04-22T16:31:27.789+08:00  INFO 22464 --- [PetBoard-backend] [restartedMain] o.s.m.s.b.SimpleBrokerMessageHandler     : Stopped.
+2026-04-22T16:31:27.813+08:00  WARN 22464 --- [PetBoard-backend] [restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2026-04-22T16:31:27.832+08:00  INFO 22464 --- [PetBoard-backend] [restartedMain] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} closing ...
+2026-04-22T16:31:27.853+08:00  INFO 22464 --- [PetBoard-backend] [restartedMain] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} closed
+2026-04-22T16:31:27.891+08:00  INFO 22464 --- [PetBoard-backend] [restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-04-22T16:31:27.916+08:00 ERROR 22464 --- [PetBoard-backend] [restartedMain] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+2026-04-22T16:34:10.524+08:00  INFO 22656 --- [PetBoard-backend] [restartedMain] c.q.p.p.PetBoardBackendApplication       : Starting PetBoardBackendApplication using Java 17.0.12 with PID 22656 (E:\Design\PetBoard-backend\build\classes\java\main started by 30837 in E:\Design\PetBoard-backend)
+2026-04-22T16:34:10.527+08:00  INFO 22656 --- [PetBoard-backend] [restartedMain] c.q.p.p.PetBoardBackendApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-04-22T16:34:10.575+08:00  INFO 22656 --- [PetBoard-backend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-04-22T16:34:10.576+08:00  INFO 22656 --- [PetBoard-backend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-04-22T16:34:11.986+08:00  INFO 22656 --- [PetBoard-backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-22T16:34:11.991+08:00  INFO 22656 --- [PetBoard-backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-22T16:34:12.027+08:00  INFO 22656 --- [PetBoard-backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 18 ms. Found 0 Redis repository interfaces.
+2026-04-22T16:34:12.828+08:00  INFO 22656 --- [PetBoard-backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-04-22T16:34:12.848+08:00  INFO 22656 --- [PetBoard-backend] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-22T16:34:12.849+08:00  INFO 22656 --- [PetBoard-backend] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.53]
+2026-04-22T16:34:12.955+08:00  INFO 22656 --- [PetBoard-backend] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-04-22T16:34:12.956+08:00  INFO 22656 --- [PetBoard-backend] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2380 ms
+2026-04-22T16:34:13.165+08:00 DEBUG 22656 --- [PetBoard-backend] [restartedMain] c.q.p.petsystem.config.JwtAuthFilter     : Filter 'jwtAuthFilter' configured for use
+2026-04-22T16:34:13.725+08:00  INFO 22656 --- [PetBoard-backend] [restartedMain] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} inited
+2026-04-22T16:34:17.011+08:00  INFO 22656 --- [PetBoard-backend] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-04-22T16:34:17.055+08:00  WARN 22656 --- [PetBoard-backend] [restartedMain] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 2e0d586b-bda3-4535-9fc0-616e13222ffe
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-04-22T16:34:17.062+08:00  INFO 22656 --- [PetBoard-backend] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-04-22T16:34:17.915+08:00  INFO 22656 --- [PetBoard-backend] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-04-22T16:34:17.974+08:00  INFO 22656 --- [PetBoard-backend] [restartedMain] o.s.m.s.b.SimpleBrokerMessageHandler     : Starting...
+2026-04-22T16:34:17.975+08:00  INFO 22656 --- [PetBoard-backend] [restartedMain] o.s.m.s.b.SimpleBrokerMessageHandler     : BrokerAvailabilityEvent[available=true, SimpleBrokerMessageHandler [org.springframework.messaging.simp.broker.DefaultSubscriptionRegistry@241b8814]]
+2026-04-22T16:34:17.975+08:00  INFO 22656 --- [PetBoard-backend] [restartedMain] o.s.m.s.b.SimpleBrokerMessageHandler     : Started.
+2026-04-22T16:34:17.994+08:00  INFO 22656 --- [PetBoard-backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-04-22T16:34:18.013+08:00  INFO 22656 --- [PetBoard-backend] [restartedMain] c.q.p.p.PetBoardBackendApplication       : Started PetBoardBackendApplication in 7.889 seconds (process running for 9.102)
+2026-04-22T16:34:18.040+08:00  INFO 22656 --- [PetBoard-backend] [MessageBroker-1] c.q.p.petsystem.task.OrderTimeoutTask    : 开始执行订单超时检测任务...
+2026-04-22T16:34:18.185+08:00  INFO 22656 --- [PetBoard-backend] [MessageBroker-1] c.q.p.petsystem.task.OrderTimeoutTask    : 无超时订单，任务完成
+2026-04-22T16:34:18.467+08:00  INFO 22656 --- [PetBoard-backend] [RMI TCP Connection(2)-192.168.3.26] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-22T16:34:18.468+08:00  INFO 22656 --- [PetBoard-backend] [RMI TCP Connection(2)-192.168.3.26] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-04-22T16:34:18.470+08:00  INFO 22656 --- [PetBoard-backend] [RMI TCP Connection(2)-192.168.3.26] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-04-22T16:35:27.820+08:00  INFO 22656 --- [PetBoard-backend] [MessageBroker-2] o.s.w.s.c.WebSocketMessageBrokerStats    : WebSocketSession[0 current WS(0)-HttpStream(0)-HttpPoll(0), 0 total, 0 closed abnormally (0 connect failure, 0 send limit, 0 transport error)], stompSubProtocol[processed CONNECT(0)-CONNECTED(0)-DISCONNECT(0)], stompBrokerRelay[null], inboundChannel[pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 0], outboundChannel[pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 0], sockJsScheduler[pool size = 3, active threads = 1, queued tasks = 1, completed tasks = 1]
+2026-04-22T16:42:57.330+08:00  INFO 22656 --- [PetBoard-backend] [http-nio-8080-exec-2] c.q.p.p.s.impl.LocationServiceImpl       : 搜索附近商家成功，lat=30.2741, lon=120.1551, radius=15.0km, 找到3个商家
+2026-04-22T16:43:00.068+08:00 DEBUG 22656 --- [PetBoard-backend] [http-nio-8080-exec-1] c.q.p.p.service.impl.BoardServiceImpl    : 公开查询寄养帖子，boardType: 0, petType: null, 省份: null, 城市: null
+2026-04-22T16:43:06.328+08:00  INFO 22656 --- [PetBoard-backend] [http-nio-8080-exec-6] c.q.p.p.s.impl.LocationServiceImpl       : 搜索附近商家成功，lat=30.2741, lon=120.1551, radius=15.0km, 找到3个商家
+2026-04-22T16:43:13.269+08:00  INFO 22656 --- [PetBoard-backend] [http-nio-8080-exec-8] c.q.p.p.s.impl.ScheduleServiceImpl       : 智能推荐笼舍，merchantId=5, petType=1, 可用数量=1
+2026-04-22T16:43:13.297+08:00  INFO 22656 --- [PetBoard-backend] [http-nio-8080-exec-9] c.q.p.p.s.impl.ScheduleServiceImpl       : 智能推荐笼舍，merchantId=5, petType=1, 可用数量=1
+2026-04-22T16:43:13.302+08:00  INFO 22656 --- [PetBoard-backend] [http-nio-8080-exec-2] c.q.p.p.service.impl.PricingServiceImpl  : Price calculated, cageId=13, days=1, base=66.00, adjustedBase=58.0800, extra=0, insurance=0, final=58.08
+2026-04-22T16:43:13.304+08:00  INFO 22656 --- [PetBoard-backend] [http-nio-8080-exec-10] c.q.p.p.service.impl.PricingServiceImpl  : Price calculated, cageId=13, days=1, base=66.00, adjustedBase=58.0800, extra=0, insurance=0, final=58.08
+2026-04-22T16:43:13.329+08:00  INFO 22656 --- [PetBoard-backend] [http-nio-8080-exec-1] c.q.p.p.service.impl.PricingServiceImpl  : Price calculated, cageId=13, days=1, base=66.00, adjustedBase=58.0800, extra=0, insurance=0, final=58.08
+2026-04-22T16:43:17.996+08:00  INFO 22656 --- [PetBoard-backend] [http-nio-8080-exec-3] c.q.p.p.s.impl.LocationServiceImpl       : 搜索附近商家成功，lat=30.2741, lon=120.1551, radius=15.0km, 找到3个商家
+2026-04-22T16:43:19.779+08:00 DEBUG 22656 --- [PetBoard-backend] [http-nio-8080-exec-4] c.q.p.p.service.impl.BoardServiceImpl    : 公开查询寄养帖子，boardType: 0, petType: null, 省份: null, 城市: null
+2026-04-22T16:43:21.970+08:00  INFO 22656 --- [PetBoard-backend] [http-nio-8080-exec-6] c.q.p.p.s.impl.LocationServiceImpl       : 搜索附近商家成功，lat=30.2741, lon=120.1551, radius=15.0km, 找到3个商家
+2026-04-22T16:43:39.178+08:00  INFO 22656 --- [PetBoard-backend] [http-nio-8080-exec-8] c.q.p.p.s.impl.LocationServiceImpl       : 搜索附近商家成功，lat=30.2741, lon=120.1551, radius=15.0km, 找到3个商家
+2026-04-22T16:44:18.028+08:00  INFO 22656 --- [PetBoard-backend] [MessageBroker-1] c.q.p.petsystem.task.OrderTimeoutTask    : 开始执行订单超时检测任务...
+2026-04-22T16:44:18.030+08:00  INFO 22656 --- [PetBoard-backend] [MessageBroker-1] c.q.p.petsystem.task.OrderTimeoutTask    : 无超时订单，任务完成
+2026-04-22T16:44:22.794+08:00  INFO 22656 --- [PetBoard-backend] [http-nio-8080-exec-1] c.q.p.p.s.impl.DashboardServiceImpl      : 获取全局统计数据成功
+2026-04-22T16:44:22.817+08:00 DEBUG 22656 --- [PetBoard-backend] [http-nio-8080-exec-10] c.q.p.p.service.impl.AdminServiceImpl    : 管理员获取数据看板统计信息
+2026-04-22T16:44:26.381+08:00 DEBUG 22656 --- [PetBoard-backend] [http-nio-8080-exec-4] c.q.p.p.service.impl.AdminServiceImpl    : 管理员查询用户列表，手机号筛选: null，角色筛选: null，页码: 1
+2026-04-22T16:44:28.355+08:00  INFO 22656 --- [PetBoard-backend] [http-nio-8080-exec-6] c.q.p.p.s.impl.MerchantAuditServiceImpl  : 查询所有商家审核列表，auditStatus=0, current=1, size=10, total=3
+2026-04-22T16:44:30.068+08:00  INFO 22656 --- [PetBoard-backend] [http-nio-8080-exec-5] c.q.p.p.s.impl.MerchantAuditServiceImpl  : 查询所有商家审核列表，auditStatus=1, current=1, size=10, total=15
+2026-04-22T16:44:31.023+08:00  INFO 22656 --- [PetBoard-backend] [http-nio-8080-exec-7] c.q.p.p.s.impl.MerchantAuditServiceImpl  : 查询所有商家审核列表，auditStatus=2, current=1, size=10, total=2
+2026-04-22T16:44:31.451+08:00  INFO 22656 --- [PetBoard-backend] [http-nio-8080-exec-8] c.q.p.p.s.impl.MerchantAuditServiceImpl  : 查询所有商家审核列表，auditStatus=0, current=1, size=10, total=3
+2026-04-22T16:44:32.927+08:00  INFO 22656 --- [PetBoard-backend] [http-nio-8080-exec-2] c.q.p.p.s.impl.DashboardServiceImpl      : 获取全局统计数据成功
+2026-04-22T16:44:32.940+08:00 DEBUG 22656 --- [PetBoard-backend] [http-nio-8080-exec-9] c.q.p.p.service.impl.AdminServiceImpl    : 管理员获取数据看板统计信息
+2026-04-22T16:44:48.883+08:00  INFO 22656 --- [PetBoard-backend] [http-nio-8080-exec-10] c.q.p.p.s.impl.MerchantAuditServiceImpl  : 查询所有商家审核列表，auditStatus=0, current=1, size=10, total=3
+2026-04-22T16:45:10.358+08:00  INFO 22656 --- [PetBoard-backend] [http-nio-8080-exec-8] c.q.p.p.s.impl.MerchantAuditServiceImpl  : 查询所有商家审核列表，auditStatus=0, current=1, size=10, total=3
+2026-04-22T16:48:38.694+08:00  INFO 22656 --- [PetBoard-backend] [http-nio-8080-exec-3] c.q.p.p.s.impl.MerchantAuditServiceImpl  : 查询商家审核状态，merchantId=4, status=1
+2026-04-22T16:50:45.204+08:00 DEBUG 22656 --- [PetBoard-backend] [http-nio-8080-exec-5] c.q.p.p.service.impl.BoardServiceImpl    : 公开查询寄养帖子，boardType: 0, petType: null, 省份: null, 城市: null
+2026-04-22T16:50:48.102+08:00  INFO 22656 --- [PetBoard-backend] [http-nio-8080-exec-6] c.q.p.p.s.impl.LocationServiceImpl       : 搜索附近商家成功，lat=30.2741, lon=120.1551, radius=15.0km, 找到3个商家
+2026-04-22T16:50:55.480+08:00  INFO 22656 --- [PetBoard-backend] [http-nio-8080-exec-7] c.q.p.p.s.impl.LocationServiceImpl       : 搜索附近商家成功，lat=30.2741, lon=120.1551, radius=15.0km, 找到3个商家
+2026-04-22T16:51:31.288+08:00  INFO 22656 --- [PetBoard-backend] [http-nio-8080-exec-7] c.q.p.p.service.impl.PaymentServiceImpl  : 创建支付订单成功，paymentNo=PAY1776847891287, orderId=1000000000001, amount=476.00
+2026-04-22T16:51:34.061+08:00  INFO 22656 --- [PetBoard-backend] [http-nio-8080-exec-8] c.q.p.p.service.impl.PaymentServiceImpl  : 创建支付订单成功，paymentNo=PAY1776847894061, orderId=1000000000001, amount=476.00
+2026-04-22T16:51:39.595+08:00  INFO 22656 --- [PetBoard-backend] [http-nio-8080-exec-1] c.q.p.p.s.impl.LocationServiceImpl       : 搜索附近商家成功，lat=30.2741, lon=120.1551, radius=15.0km, 找到3个商家
+2026-04-22T16:51:43.124+08:00 DEBUG 22656 --- [PetBoard-backend] [http-nio-8080-exec-10] c.q.p.p.service.impl.BoardServiceImpl    : 公开查询寄养帖子，boardType: 0, petType: null, 省份: null, 城市: null
+2026-04-22T16:51:45.606+08:00  INFO 22656 --- [PetBoard-backend] [http-nio-8080-exec-4] c.q.p.p.s.impl.LocationServiceImpl       : 搜索附近商家成功，lat=30.2741, lon=120.1551, radius=15.0km, 找到3个商家
+2026-04-22T16:52:22.480+08:00  INFO 22656 --- [PetBoard-backend] [http-nio-8080-exec-6] c.q.p.p.s.impl.LocationServiceImpl       : 搜索附近商家成功，lat=30.2741, lon=120.1551, radius=15.0km, 找到3个商家
+2026-04-22T16:52:27.446+08:00  INFO 22656 --- [PetBoard-backend] [http-nio-8080-exec-8] c.q.p.p.s.impl.LocationServiceImpl       : 搜索附近商家成功，lat=30.2741, lon=120.1551, radius=15.0km, 找到3个商家
+2026-04-22T16:52:28.355+08:00 DEBUG 22656 --- [PetBoard-backend] [http-nio-8080-exec-2] c.q.p.p.service.impl.BoardServiceImpl    : 公开查询寄养帖子，boardType: 0, petType: null, 省份: null, 城市: null
+2026-04-22T16:52:38.526+08:00  INFO 22656 --- [PetBoard-backend] [http-nio-8080-exec-6] c.q.p.p.s.impl.MerchantAuditServiceImpl  : 查询所有商家审核列表，auditStatus=0, current=1, size=10, total=3
+2026-04-22T16:52:41.336+08:00  INFO 22656 --- [PetBoard-backend] [http-nio-8080-exec-1] c.q.p.p.s.impl.MerchantAuditServiceImpl  : 查询所有商家审核列表，auditStatus=0, current=1, size=10, total=3
+2026-04-22T16:54:18.023+08:00  INFO 22656 --- [PetBoard-backend] [MessageBroker-2] c.q.p.petsystem.task.OrderTimeoutTask    : 开始执行订单超时检测任务...
+2026-04-22T16:54:18.025+08:00  INFO 22656 --- [PetBoard-backend] [MessageBroker-2] c.q.p.petsystem.task.OrderTimeoutTask    : 无超时订单，任务完成
+2026-04-22T16:56:45.124+08:00  INFO 22656 --- [PetBoard-backend] [http-nio-8080-exec-3] c.q.p.p.s.impl.MerchantAuditServiceImpl  : 查询所有商家审核列表，auditStatus=0, current=1, size=10, total=3
+2026-04-22T16:57:00.153+08:00 DEBUG 22656 --- [PetBoard-backend] [http-nio-8080-exec-2] c.q.p.p.service.impl.BoardServiceImpl    : 公开查询寄养帖子，boardType: 0, petType: null, 省份: null, 城市: null
+2026-04-22T16:57:01.265+08:00  INFO 22656 --- [PetBoard-backend] [http-nio-8080-exec-1] c.q.p.p.s.impl.LocationServiceImpl       : 搜索附近商家成功，lat=30.2741, lon=120.1551, radius=15.0km, 找到3个商家
+2026-04-22T16:57:05.068+08:00  INFO 22656 --- [PetBoard-backend] [http-nio-8080-exec-4] c.q.p.p.s.impl.LocationServiceImpl       : 搜索附近商家成功，lat=30.2741, lon=120.1551, radius=15.0km, 找到3个商家
+2026-04-22T16:57:38.994+08:00  INFO 22656 --- [PetBoard-backend] [http-nio-8080-exec-5] c.q.p.p.s.impl.LocationServiceImpl       : 搜索附近商家成功，lat=30.2741, lon=120.1551, radius=15.0km, 找到3个商家
+2026-04-22T16:57:40.649+08:00 DEBUG 22656 --- [PetBoard-backend] [http-nio-8080-exec-7] c.q.p.p.service.impl.BoardServiceImpl    : 公开查询寄养帖子，boardType: 0, petType: null, 省份: null, 城市: null
+2026-04-22T16:57:43.597+08:00  INFO 22656 --- [PetBoard-backend] [http-nio-8080-exec-2] c.q.p.p.s.impl.LocationServiceImpl       : 搜索附近商家成功，lat=30.2741, lon=120.1551, radius=15.0km, 找到3个商家
+2026-04-22T16:57:56.632+08:00  INFO 22656 --- [PetBoard-backend] [http-nio-8080-exec-10] c.q.p.p.s.impl.DashboardServiceImpl      : 获取全局统计数据成功
+2026-04-22T16:57:56.638+08:00 DEBUG 22656 --- [PetBoard-backend] [http-nio-8080-exec-4] c.q.p.p.service.impl.AdminServiceImpl    : 管理员获取数据看板统计信息
+2026-04-22T16:57:58.986+08:00  INFO 22656 --- [PetBoard-backend] [http-nio-8080-exec-6] c.q.p.p.s.impl.MerchantAuditServiceImpl  : 查询所有商家审核列表，auditStatus=0, current=1, size=10, total=3
+2026-04-22T17:01:32.765+08:00  INFO 22656 --- [PetBoard-backend] [http-nio-8080-exec-8] c.q.p.p.s.impl.DashboardServiceImpl      : 获取全局统计数据成功
+2026-04-22T17:01:32.772+08:00 DEBUG 22656 --- [PetBoard-backend] [http-nio-8080-exec-7] c.q.p.p.service.impl.AdminServiceImpl    : 管理员获取数据看板统计信息
+2026-04-22T17:02:02.448+08:00  INFO 22656 --- [PetBoard-backend] [http-nio-8080-exec-1] c.q.p.p.s.impl.LocationServiceImpl       : 搜索附近商家成功，lat=30.2741, lon=120.1551, radius=15.0km, 找到3个商家
+2026-04-22T17:02:06.214+08:00 DEBUG 22656 --- [PetBoard-backend] [http-nio-8080-exec-4] c.q.p.p.service.impl.BoardServiceImpl    : 公开查询寄养帖子，boardType: 0, petType: null, 省份: null, 城市: null
+2026-04-22T17:02:06.954+08:00  INFO 22656 --- [PetBoard-backend] [http-nio-8080-exec-6] c.q.p.p.s.impl.LocationServiceImpl       : 搜索附近商家成功，lat=30.2741, lon=120.1551, radius=15.0km, 找到3个商家
+2026-04-22T17:04:18.017+08:00  INFO 22656 --- [PetBoard-backend] [MessageBroker-3] c.q.p.petsystem.task.OrderTimeoutTask    : 开始执行订单超时检测任务...
+2026-04-22T17:04:18.020+08:00  INFO 22656 --- [PetBoard-backend] [MessageBroker-3] c.q.p.petsystem.task.OrderTimeoutTask    : 发现5个超时订单，开始自动取消...
+2026-04-22T17:04:18.029+08:00  INFO 22656 --- [PetBoard-backend] [MessageBroker-3] c.q.p.petsystem.task.OrderTimeoutTask    : 释放笼舍库存成功，cageId=1, 当前可用=8
+2026-04-22T17:04:18.029+08:00  INFO 22656 --- [PetBoard-backend] [MessageBroker-3] c.q.p.petsystem.task.OrderTimeoutTask    : 订单ORD202604210001已自动取消（超时30分钟未接单）
+2026-04-22T17:04:18.036+08:00  INFO 22656 --- [PetBoard-backend] [MessageBroker-3] c.q.p.petsystem.task.OrderTimeoutTask    : 释放笼舍库存成功，cageId=7, 当前可用=9
+2026-04-22T17:04:18.036+08:00  INFO 22656 --- [PetBoard-backend] [MessageBroker-3] c.q.p.petsystem.task.OrderTimeoutTask    : 订单ORD202604210002已自动取消（超时30分钟未接单）
+2026-04-22T17:04:18.039+08:00  INFO 22656 --- [PetBoard-backend] [MessageBroker-3] c.q.p.petsystem.task.OrderTimeoutTask    : 释放笼舍库存成功，cageId=9, 当前可用=7
+2026-04-22T17:04:18.039+08:00  INFO 22656 --- [PetBoard-backend] [MessageBroker-3] c.q.p.petsystem.task.OrderTimeoutTask    : 订单ORD202604210003已自动取消（超时30分钟未接单）
+2026-04-22T17:04:18.043+08:00  INFO 22656 --- [PetBoard-backend] [MessageBroker-3] c.q.p.petsystem.task.OrderTimeoutTask    : 释放笼舍库存成功，cageId=11, 当前可用=10
+2026-04-22T17:04:18.044+08:00  INFO 22656 --- [PetBoard-backend] [MessageBroker-3] c.q.p.petsystem.task.OrderTimeoutTask    : 订单ORD202604210004已自动取消（超时30分钟未接单）
+2026-04-22T17:04:18.050+08:00  INFO 22656 --- [PetBoard-backend] [MessageBroker-3] c.q.p.petsystem.task.OrderTimeoutTask    : 释放笼舍库存成功，cageId=14, 当前可用=5
+2026-04-22T17:04:18.050+08:00  INFO 22656 --- [PetBoard-backend] [MessageBroker-3] c.q.p.petsystem.task.OrderTimeoutTask    : 订单ORD202604210005已自动取消（超时30分钟未接单）
+2026-04-22T17:04:18.050+08:00  INFO 22656 --- [PetBoard-backend] [MessageBroker-3] c.q.p.petsystem.task.OrderTimeoutTask    : 订单超时检测任务完成，成功5个，失败0个
+2026-04-22T17:05:27.840+08:00  INFO 22656 --- [PetBoard-backend] [MessageBroker-1] o.s.w.s.c.WebSocketMessageBrokerStats    : WebSocketSession[0 current WS(0)-HttpStream(0)-HttpPoll(0), 0 total, 0 closed abnormally (0 connect failure, 0 send limit, 0 transport error)], stompSubProtocol[processed CONNECT(0)-CONNECTED(0)-DISCONNECT(0)], stompBrokerRelay[null], inboundChannel[pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 0], outboundChannel[pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 0], sockJsScheduler[pool size = 7, active threads = 1, queued tasks = 1, completed tasks = 5]
+2026-04-22T17:14:18.016+08:00  INFO 22656 --- [PetBoard-backend] [MessageBroker-4] c.q.p.petsystem.task.OrderTimeoutTask    : 开始执行订单超时检测任务...
+2026-04-22T17:14:18.018+08:00  INFO 22656 --- [PetBoard-backend] [MessageBroker-4] c.q.p.petsystem.task.OrderTimeoutTask    : 无超时订单，任务完成
+2026-04-22T17:24:18.023+08:00  INFO 22656 --- [PetBoard-backend] [MessageBroker-6] c.q.p.petsystem.task.OrderTimeoutTask    : 开始执行订单超时检测任务...
+2026-04-22T17:24:18.027+08:00  INFO 22656 --- [PetBoard-backend] [MessageBroker-6] c.q.p.petsystem.task.OrderTimeoutTask    : 无超时订单，任务完成
+2026-04-22T17:34:18.045+08:00  INFO 22656 --- [PetBoard-backend] [MessageBroker-7] c.q.p.petsystem.task.OrderTimeoutTask    : 开始执行订单超时检测任务...
+2026-04-22T17:34:18.048+08:00  INFO 22656 --- [PetBoard-backend] [MessageBroker-7] c.q.p.petsystem.task.OrderTimeoutTask    : 无超时订单，任务完成
+2026-04-22T17:35:27.852+08:00  INFO 22656 --- [PetBoard-backend] [MessageBroker-2] o.s.w.s.c.WebSocketMessageBrokerStats    : WebSocketSession[0 current WS(0)-HttpStream(0)-HttpPoll(0), 0 total, 0 closed abnormally (0 connect failure, 0 send limit, 0 transport error)], stompSubProtocol[processed CONNECT(0)-CONNECTED(0)-DISCONNECT(0)], stompBrokerRelay[null], inboundChannel[pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 0], outboundChannel[pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 0], sockJsScheduler[pool size = 11, active threads = 1, queued tasks = 1, completed tasks = 9]
+2026-04-22T17:44:18.038+08:00  INFO 22656 --- [PetBoard-backend] [MessageBroker-5] c.q.p.petsystem.task.OrderTimeoutTask    : 开始执行订单超时检测任务...
+2026-04-22T17:44:18.041+08:00  INFO 22656 --- [PetBoard-backend] [MessageBroker-5] c.q.p.petsystem.task.OrderTimeoutTask    : 无超时订单，任务完成
+2026-04-22T17:54:18.019+08:00  INFO 22656 --- [PetBoard-backend] [MessageBroker-8] c.q.p.petsystem.task.OrderTimeoutTask    : 开始执行订单超时检测任务...
+2026-04-22T17:54:18.023+08:00  INFO 22656 --- [PetBoard-backend] [MessageBroker-8] c.q.p.petsystem.task.OrderTimeoutTask    : 无超时订单，任务完成
+2026-04-22T17:58:41.178+08:00  INFO 22656 --- [PetBoard-backend] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-22T17:58:41.626+08:00  INFO 22656 --- [PetBoard-backend] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-04-22T17:58:41.643+08:00  INFO 22656 --- [PetBoard-backend] [SpringApplicationShutdownHook] o.s.m.s.b.SimpleBrokerMessageHandler     : Stopping...
+2026-04-22T17:58:41.644+08:00  INFO 22656 --- [PetBoard-backend] [SpringApplicationShutdownHook] o.s.m.s.b.SimpleBrokerMessageHandler     : BrokerAvailabilityEvent[available=false, SimpleBrokerMessageHandler [org.springframework.messaging.simp.broker.DefaultSubscriptionRegistry@241b8814]]
+2026-04-22T17:58:41.644+08:00  INFO 22656 --- [PetBoard-backend] [SpringApplicationShutdownHook] o.s.m.s.b.SimpleBrokerMessageHandler     : Stopped.
+2026-04-22T17:58:41.821+08:00  INFO 22656 --- [PetBoard-backend] [SpringApplicationShutdownHook] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} closing ...
+2026-04-22T17:58:41.831+08:00  INFO 22656 --- [PetBoard-backend] [SpringApplicationShutdownHook] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} closed

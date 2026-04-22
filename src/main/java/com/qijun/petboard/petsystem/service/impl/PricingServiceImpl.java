@@ -1,8 +1,12 @@
 package com.qijun.petboard.petsystem.service.impl;
 
 import com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper;
+import com.qijun.petboard.petsystem.entity.Cage;
 import com.qijun.petboard.petsystem.entity.PricingRule;
+import com.qijun.petboard.petsystem.entity.ServiceItem;
+import com.qijun.petboard.petsystem.mapper.CageMapper;
 import com.qijun.petboard.petsystem.mapper.PricingRuleMapper;
+import com.qijun.petboard.petsystem.mapper.ServiceItemMapper;
 import com.qijun.petboard.petsystem.service.PricingService;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
@@ -11,92 +15,145 @@ import org.springframework.stereotype.Service;
 import java.math.BigDecimal;
 import java.math.RoundingMode;
 import java.time.LocalDate;
-import java.time.LocalDateTime;
+import java.time.temporal.ChronoUnit;
 import java.util.ArrayList;
+import java.util.Comparator;
 import java.util.List;
+import java.util.Optional;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
 
-/**
- * 动态定价服务实现
- */
 @Slf4j
 @Service
 @RequiredArgsConstructor
 public class PricingServiceImpl implements PricingService {
 
+    private static final Pattern DAYS_PATTERN = Pattern.compile("(\\d+)\\s*天");
+
     private final PricingRuleMapper pricingRuleMapper;
+    private final CageMapper cageMapper;
+    private final ServiceItemMapper serviceItemMapper;
 
     @Override
-    public BigDecimal calculateFinalPrice(BigDecimal basePrice, LocalDateTime startTime, LocalDateTime endTime, BigDecimal extraServices) {
-        // 计算天数
-        long days = java.time.Duration.between(startTime, endTime).toDays();
-        if (days <= 0) days = 1;
+    public BigDecimal calculateOrderPrice(
+            Long cageId,
+            LocalDate startDate,
+            LocalDate endDate,
+            List<Long> extraServiceIds,
+            boolean hasInsurance) {
 
-        // 基础总价
-        BigDecimal totalBasePrice = basePrice.multiply(BigDecimal.valueOf(days));
+        if (cageId == null || startDate == null || endDate == null) {
+            throw new RuntimeException("参数不完整");
+        }
+        if (endDate.isBefore(startDate)) {
+            throw new RuntimeException("结束日期不能早于开始日期");
+        }
 
-        // 获取适用的定价规则
-        List<PricingRule> applicableRules = getApplicableRules(startTime.toLocalDate(), endTime.toLocalDate(), days);
+        long days = ChronoUnit.DAYS.between(startDate, endDate);
+        if (days <= 0) {
+            days = 1;
+        }
 
-        // 应用规则
-        BigDecimal finalPrice = totalBasePrice;
-        for (PricingRule rule : applicableRules) {
-            if (rule.getRuleType() == 1) {
-                // 节假日溢价
-                finalPrice = finalPrice.multiply(rule.getCoefficient());
-                log.info("应用节假日溢价规则：{}，系数：{}", rule.getRuleName(), rule.getCoefficient());
-            } else if (rule.getRuleType() == 2) {
-                // 长期折扣
-                finalPrice = finalPrice.multiply(rule.getCoefficient());
-                log.info("应用长期折扣规则：{}，系数：{}", rule.getRuleName(), rule.getCoefficient());
+        Cage cage = cageMapper.selectById(cageId);
+        if (cage == null) {
+            throw new RuntimeException("所选笼舍不存在");
+        }
+        if (cage.getBasePrice() == null) {
+            throw new RuntimeException("笼舍基础价格缺失");
+        }
+
+        BigDecimal totalBasePrice = cage.getBasePrice().multiply(BigDecimal.valueOf(days));
+        BigDecimal adjustedBasePrice = applyRules(totalBasePrice, startDate, endDate, days);
+
+        BigDecimal extraServicesTotal = BigDecimal.ZERO;
+        if (extraServiceIds != null && !extraServiceIds.isEmpty()) {
+            for (Long serviceId : extraServiceIds) {
+                ServiceItem item = serviceItemMapper.selectById(serviceId);
+                if (item != null && item.getPrice() != null && Integer.valueOf(1).equals(item.getStatus())) {
+                    extraServicesTotal = extraServicesTotal.add(item.getPrice());
+                }
             }
         }
 
-        // 加上增值服务费用
-        if (extraServices != null) {
-            finalPrice = finalPrice.add(extraServices);
-        }
+        BigDecimal insuranceFee = hasInsurance ? new BigDecimal("25.00") : BigDecimal.ZERO;
 
-        // 保留两位小数
-        finalPrice = finalPrice.setScale(2, RoundingMode.HALF_UP);
+        BigDecimal finalPrice = adjustedBasePrice
+                .add(extraServicesTotal)
+                .add(insuranceFee)
+                .setScale(2, RoundingMode.HALF_UP);
 
-        log.info("价格计算完成：基础价格={}, 天数={}, 增值服务={}, 最终价格={}",
-                basePrice, days, extraServices, finalPrice);
-
+        log.info("Price calculated, cageId={}, days={}, base={}, adjustedBase={}, extra={}, insurance={}, final={}",
+                cageId, days, totalBasePrice, adjustedBasePrice, extraServicesTotal, insuranceFee, finalPrice);
         return finalPrice;
     }
 
-    private List<PricingRule> getApplicableRules(LocalDate startDate, LocalDate endDate, long days) {
-        List<PricingRule> applicableRules = new ArrayList<>();
+    private BigDecimal applyRules(BigDecimal basePrice, LocalDate startDate, LocalDate endDate, long days) {
+        BigDecimal price = basePrice;
+        List<PricingRule> rules = getActiveRules();
 
-        // 查询所有启用的规则
-        LambdaQueryWrapper<PricingRule> wrapper = new LambdaQueryWrapper<>();
-        wrapper.eq(PricingRule::getStatus, 1);
-        List<PricingRule> allRules = pricingRuleMapper.selectList(wrapper);
+        List<PricingRule> holidayRules = new ArrayList<>();
+        List<PricingRule> durationRules = new ArrayList<>();
 
-        for (PricingRule rule : allRules) {
-            // 节假日规则：日期范围重叠
-            if (rule.getRuleType() == 1) {
-                if (rule.getStartDate() != null && rule.getEndDate() != null) {
-                    if (!startDate.isAfter(rule.getEndDate()) && !endDate.isBefore(rule.getStartDate())) {
-                        applicableRules.add(rule);
-                    }
-                }
+        for (PricingRule rule : rules) {
+            if (rule.getRuleType() == null || rule.getCoefficient() == null) {
+                continue;
             }
-            // 长期折扣规则：根据天数
-            else if (rule.getRuleType() == 2) {
-                // 这里可以添加更复杂的天数判断逻辑
-                applicableRules.add(rule);
+            if (rule.getRuleType() == 1 && isDateRuleApplicable(rule, startDate, endDate)) {
+                holidayRules.add(rule);
+            }
+            if (rule.getRuleType() == 2 && isDurationRuleApplicable(rule, startDate, endDate, days)) {
+                durationRules.add(rule);
             }
         }
 
-        return applicableRules;
+        for (PricingRule rule : holidayRules) {
+            price = price.multiply(rule.getCoefficient());
+        }
+
+        Optional<PricingRule> bestDurationRule = durationRules.stream()
+                .min(Comparator.comparing(PricingRule::getCoefficient));
+        if (bestDurationRule.isPresent()) {
+            price = price.multiply(bestDurationRule.get().getCoefficient());
+        }
+
+        return price;
+    }
+
+    private boolean isDateRuleApplicable(PricingRule rule, LocalDate startDate, LocalDate endDate) {
+        if (rule.getStartDate() == null || rule.getEndDate() == null) {
+            return false;
+        }
+        return !startDate.isAfter(rule.getEndDate()) && !endDate.isBefore(rule.getStartDate());
+    }
+
+    private boolean isDurationRuleApplicable(PricingRule rule, LocalDate startDate, LocalDate endDate, long days) {
+        if (rule.getStartDate() != null && rule.getEndDate() != null && !isDateRuleApplicable(rule, startDate, endDate)) {
+            return false;
+        }
+
+        Integer minDays = extractMinDays(rule);
+        if (minDays == null) {
+            return true;
+        }
+        return days >= minDays;
+    }
+
+    private Integer extractMinDays(PricingRule rule) {
+        String text = (rule.getRuleName() == null ? "" : rule.getRuleName()) + " "
+                + (rule.getDescription() == null ? "" : rule.getDescription());
+        Matcher matcher = DAYS_PATTERN.matcher(text);
+        if (matcher.find()) {
+            return Integer.parseInt(matcher.group(1));
+        }
+        return null;
     }
 
     @Override
     public List<PricingRule> getActiveRules() {
         LambdaQueryWrapper<PricingRule> wrapper = new LambdaQueryWrapper<>();
         wrapper.eq(PricingRule::getStatus, 1)
-                .orderByAsc(PricingRule::getRuleType);
+                .orderByAsc(PricingRule::getRuleType)
+                .orderByAsc(PricingRule::getId);
         return pricingRuleMapper.selectList(wrapper);
     }
 
@@ -104,7 +161,6 @@ public class PricingServiceImpl implements PricingService {
     public PricingRule addPricingRule(PricingRule rule) {
         rule.setStatus(1);
         pricingRuleMapper.insert(rule);
-        log.info("添加定价规则成功，ruleId={}, ruleName={}", rule.getId(), rule.getRuleName());
         return rule;
     }
 
@@ -115,7 +171,6 @@ public class PricingServiceImpl implements PricingService {
             throw new RuntimeException("定价规则不存在");
         }
         pricingRuleMapper.updateById(rule);
-        log.info("更新定价规则成功，ruleId={}", rule.getId());
         return pricingRuleMapper.selectById(rule.getId());
     }
 
@@ -126,11 +181,13 @@ public class PricingServiceImpl implements PricingService {
             throw new RuntimeException("定价规则不存在");
         }
         pricingRuleMapper.deleteById(ruleId);
-        log.info("删除定价规则成功，ruleId={}", ruleId);
     }
 
     @Override
     public List<PricingRule> getAllRules() {
-        return pricingRuleMapper.selectList(null);
+        LambdaQueryWrapper<PricingRule> wrapper = new LambdaQueryWrapper<>();
+        wrapper.orderByAsc(PricingRule::getRuleType)
+                .orderByAsc(PricingRule::getId);
+        return pricingRuleMapper.selectList(wrapper);
     }
 }

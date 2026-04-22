@@ -10,12 +10,9 @@ import org.springframework.format.annotation.DateTimeFormat;
 import org.springframework.web.bind.annotation.*;
 
 import java.math.BigDecimal;
-import java.time.LocalDateTime;
+import java.time.LocalDate;
 import java.util.List;
 
-/**
- * 定价服务控制器
- */
 @Tag(name = "定价服务")
 @RestController
 @RequestMapping("/api/pricing")
@@ -27,11 +24,18 @@ public class PricingController {
     @Operation(summary = "计算订单价格")
     @PostMapping("/calculate")
     public Result<BigDecimal> calculatePrice(
-            @RequestParam BigDecimal basePrice,
-            @RequestParam @DateTimeFormat(pattern = "yyyy-MM-dd HH:mm:ss") LocalDateTime startTime,
-            @RequestParam @DateTimeFormat(pattern = "yyyy-MM-dd HH:mm:ss") LocalDateTime endTime,
-            @RequestParam(defaultValue = "0") BigDecimal extraServices) {
-        BigDecimal finalPrice = pricingService.calculateFinalPrice(basePrice, startTime, endTime, extraServices);
+            @RequestParam Long cageId,
+            @RequestParam @DateTimeFormat(pattern = "yyyy-MM-dd") LocalDate startDate,
+            @RequestParam @DateTimeFormat(pattern = "yyyy-MM-dd") LocalDate endDate,
+            @RequestParam(required = false) List<Long> extraServiceIds,
+            @RequestParam(defaultValue = "false") boolean hasInsurance) {
+        BigDecimal finalPrice = pricingService.calculateOrderPrice(
+                cageId,
+                startDate,
+                endDate,
+                extraServiceIds,
+                hasInsurance
+        );
         return Result.ok(finalPrice);
     }
 
